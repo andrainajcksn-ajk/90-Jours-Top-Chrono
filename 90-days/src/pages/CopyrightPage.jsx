@@ -24,7 +24,7 @@ export default function CopyrightPage() {
               <span className="text-xl"><i class="fa-brands fa-facebook-f"></i></span>
               <div className="text-left">
                 <p className="text-xs text-blue-500 font-medium uppercase tracking-wide">Facebook</p>
-                <p className="text-sm font-semibold">Andraina Ra Jacksons</p>
+                <p className="text-sm font-semibold">Andraina Jacksons</p>
               </div>
             </a>
 
